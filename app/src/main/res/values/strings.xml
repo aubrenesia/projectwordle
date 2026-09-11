@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">WordleGame</string>
+    <string name="error_wrong_length">Your guess must be 4 letters long.</string>
+    <string name="error_not_letters">Your guess can only contain letters.</string>
+    <string name="streak_label">Streak: %1$d</string>
+    <string name="win_message">Perfect! The correct word was %1$s</string>
+    <string name="lose_message">You\'ve run out of guesses! The correct word was %1$s</string>
+    <string name="streak_initial">Streak: 0</string>
+    <string name="guess_hint">Enter a 4 letter word</string>
+    <string name="submit_button">Submit</string>
+    <string name="reset_button">Reset</string>
+</resources>
